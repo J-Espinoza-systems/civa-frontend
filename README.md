@@ -1,16 +1,28 @@
-# React + Vite
+# CIVA BUS - Panel de Control React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interfaz de usuario desarrollada en **React** para la administración visual de la flota. Este proyecto representa la elección tecnológica definitiva para el ecosistema de **CIVA** tras una comparativa técnica exhaustiva.
 
-Currently, two official plugins are available:
+### El Reto: Decisión Tecnológica
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Durante la fase de mi formacion backend, se evaluaron **Angular** y **React** como opciones principales. Gracias a este reto técnico, se determinó que la flexibilidad de **React 18** y su ecosistema de Hooks ofrecían la agilidad necesaria para los requerimientos de la empresa, estableciendo a React como la tecnología estándar para nuestro desarrollo frontend.
 
-## React Compiler
+### Características y Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Visualización de Flota:** Tabla interactiva con sincronización directa a la base de datos de CIVA.
+* **Búsquedas Robustas:** Implementación de filtrado dinámico prioritario por **ID de Bus**, optimizado para el usuario.
+* **Control de Estados:** Sistema de badges inteligentes para diferenciar unidades en **ACTIVO** o **MANTENIMIENTO**.
+* **Sincronización:** Consumo de API REST mediante **Axios** con estados de carga (`isLoading`) y manejo de errores.
+* **Diseño Profesional:** Estilizado con **Bootstrap 5** para una interfaz limpia, responsiva y corporativa.
 
-## Expanding the ESLint configuration
+### Estructura de Desarrollo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Hooks de React:** Gestión eficiente del estado global y ciclo de vida con `useState` y `useEffect`.
+* **Service Pattern:** Modularización de peticiones HTTP en la capa de `BusService.js`.
+* **Clean Architecture:** Separación estricta entre la lógica de negocio y la presentación visual.
+
+### Tecnologías
+
+* **Librería:** React 18 (Vite)
+* **Estilos:** Bootstrap 5
+* **Comunicación:** Axios
+* **IDE:** Visual Studio Code
